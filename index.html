@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script> -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="flex flex-col min-h-screen">
+
+    <header>
+        <nav class="bg-black py-5">
+            <div class="container mx-auto flex items-center justify-between">
+                <a href="" id="logo" class="logo text-white font-bold text-2xl">LITECH ACADEMY</a>
+                <div class="links flex gap-4">
+                    <a href="./index.html" class="text-red-500 hover:text-red-50">HOME</a>
+                    <a href="./pages/about.html" class="text-red-500 hover:text-red-50">ABOUT</a>
+                    <a href="./pages/contact.html" class="text-red-500 hover:text-red-50">CONTACT</a>
+                </div>
+                <div class="flex items-center justify-between gap-4"> 
+                   <i class="fa-solid fa-cart-shopping  hover:text-red-600" style="color: #f4f3f7;"></i>
+                <i class="fa-regular fa-file hover:text-red-600"  style="color: #f4f3f7;"></i>
+               <button class="bg-red-600 text-white px-6 py-2 rounded-lg shadow-md hover:bg-white hover:text-red-600">
+                        Sign Up </button> </div>
+            </div>
+
+            </div>
+        </nav>
+    </header>
+    <div class="m-5 text-center">
+        <div id="count" class="text-3xl">COUNT: 0</div>
+        <button id="plus-btn" class="bg-red-500 py-2 px-4 text-white rounded-lg">CLICK</button>
+    </div>
+    <main class="flex-grow">
+        <section>
+            <div class="container mx-auto">
+                <h1 class="text-center text-3xl text-red-500 font-bold">PRODUCTS</h1>
+                <div id="PRODUCTS" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover group">
+                        <div class="relative overflow-hidden">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/968e8180-e165-4fdc-9f71-88289f5de255.png"
+                                alt="Erkaklar uchun zamonaviy futbolka, oq rangda, premium mato"
+                                class="w-full h-48 object-contain transition-transform duration-300 group-hover:scale-105">
+                            <div class="absolute top-2 right-2 bg-blue-600 text-white text-xs px-2 py-1 rounded-full">
+                                erkaklar kiyimi
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-semibold text-lg text-gray-800 mb-2 line-clamp-2">
+                                Erkaklar uchun zamonaviy futbolka
+                            </h3>
+                            <p class="text-blue-600 font-bold text-xl mb-3">
+                                $109.95
+                            </p>
+                            <div class="flex items-center mb-3">
+                                <div class="flex mr-2">
+                                    <i class="fas fa-star rating-star"></i>
+                                    <i class="fas fa-star rating-star"></i>
+                                    <i class="fas fa-star rating-star"></i>
+                                    <i class="fas fa-star rating-star"></i>
+                                    <i class="fas fa-star-half-alt rating-star"></i>
+                                </div>
+                                <span class="text-sm text-gray-600">(120)</span>
+                            </div>
+                            <p class="text-gray-600 text-sm mb-4 line-clamp-3">
+                                Juda qulay va zamonaviy futbolka, yuqori sifatli matodan tayyorlangan. Har qanday
+                                mavsumda kiyish mumkin.
+                            </p>
+                            <button
+                                class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-lg transition-colors flex items-center justify-center">
+                                <i class="fas fa-shopping-cart mr-2"></i>
+                                Savatga qo'shish
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-black py-5 text-white ">
+        <div class="container mx-auto flex items-center justify-between">
+            <p>AlliRights Reserved &#9729;</p>
+            <p class="">Copyright &copy; 2023 by Litech Academy</p>
+        </div>
+    </footer>
+    <script src="./app.js"></script>
+</body>
+
+</html>
